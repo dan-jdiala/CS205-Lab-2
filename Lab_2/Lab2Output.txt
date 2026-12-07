@@ -1,0 +1,64 @@
+Circle List using enhanced for loop:
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+Circle List using Iterator:
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+Circle List using size() and get():
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+Circle List after sorting:
+Circle [radius=2 name=c2]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+Circle [radius=30 name=c3]
+Circle [radius=100 name=c1]
+Circle [radius=408 name=c4]
+Circle List is in ascending order: true
+Rectangle List using enhanced for loop:
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+Rectangle List using Iterator:
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+Rectangle List using size() and get():
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+Rectangle List after sorting:
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+Rectangle [width=4, height=32, name=r4]
+Rectangle List is in ascending order: true
+Circle [radius=98 name=cx] not found
+Rectangle [width=4, height=4, name=r4] not found
